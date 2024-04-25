@@ -60,15 +60,20 @@ Plusieurs répétitions du processus de test et d'itération seront essentiel po
 
 ____________________Développement du front-end et du back-end de de la solution de transformation de photos en NFT____________________
 
+**Front-end:** Technologies: type HTML, CSS, Javascript. Bibliothèques Javascript: React, Vue.js .
 
+Développement: Créez l'interface utilisateur (UI) en utilisant HTML, CSS et les bibliothèques Javascript choisies.
+Assurez-vous que l'UI est réactive et s'adapte à différentes tailles d'écran.
 
+Implémentations de fonctionnalités interactives telles que l'importation de photos, la sélection des options de génération NFT et la navigation dans la galerie NFT.
+Intégration de  l'API du back-end pour communiquer avec le serveur et récupérer les données nécessaires.
 
-
-
-
-
-
-
-***
-
-***
+**Back-end:** Technologies: type Node.js, Python, ou un autre langage serveur adapté.
+Framework web: type Express.js, Django, ou Flask (facultatif).
+Blockchain: Intégration d'une API compatible avec la blockchain choisie (Ethereum, Avalanch selon les frais.).
+Base de données: MongoDB, PostgreSQL, ou une autre base de données adaptée.
+Développement:
+Créez l'API RESTful pour gérer les requêtes du front-end.
+Implémentez les fonctionnalités back-end telles que la génération de NFT, le stockage des NFT sur la blockchain, et la gestion de la galerie NFT.
+Assurez-vous que le back-end est sécurisé et traite les données des utilisateurs de manière responsable.
+Déployez le back-end sur un serveur web.
